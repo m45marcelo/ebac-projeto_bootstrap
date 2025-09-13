@@ -1,0 +1,60 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #41c9e1;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #eba50e;
+    color: #ffffff;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-resort .nav-link.active:hover {
+    color: #fff;
+}
+
+.navbar-toggler {
+    background-color: #ffeae6;
+}
+
+.section-title {
+    font-family: Pacifico, cursive;
+}
+
+#sobre-o-resort, #servico {
+    background-color: #daebf0;
+}
+
+.text-colored {
+    color: #eba50e;
+}
+
+.nav-resort .nav-link.active,
+#fale-conosco button {
+    background-color: #eba50e;
+    color: #fff;
+}
+
+.nav-resort .nav-link:hover {
+    color: #eba50e;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
